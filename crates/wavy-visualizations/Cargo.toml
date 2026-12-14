@@ -1,0 +1,13 @@
+[package]
+name = "wavy-visualizations"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+wavy-core.workspace = true
+wavy-dsp.workspace = true
+wavy-graphics.workspace = true
+wgpu.workspace = true
+bytemuck.workspace = true

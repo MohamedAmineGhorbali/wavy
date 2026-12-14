@@ -1,0 +1,17 @@
+# Build artifacts
+/target/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo

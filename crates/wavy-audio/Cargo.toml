@@ -1,0 +1,12 @@
+[package]
+name = "wavy-audio"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+wavy-core.workspace = true
+cpal.workspace = true
+symphonia.workspace = true
+tracing.workspace = true

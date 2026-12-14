@@ -1,0 +1,26 @@
+[package]
+name = "wavy-app"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "wavy"
+path = "src/main.rs"
+
+[dependencies]
+wavy-core.workspace = true
+wavy-dsp.workspace = true
+wavy-audio.workspace = true
+wavy-graphics.workspace = true
+wavy-visualizations.workspace = true
+wavy-ui.workspace = true
+wgpu.workspace = true
+winit.workspace = true
+egui.workspace = true
+egui-wgpu.workspace = true
+egui-winit.workspace = true
+rfd.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
